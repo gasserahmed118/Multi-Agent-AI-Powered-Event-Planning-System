@@ -106,7 +106,7 @@ with st.sidebar:
     st.header("⚙️ System")
 
     st.write(
-        "The system uses Qwen2.5-1.5B-Instruct "
+        "The system uses Qwen2.5-7B-Instruct "
         "with GPU 4-bit quantization when available."
     )
 
